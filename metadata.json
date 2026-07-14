@@ -1,0 +1,6 @@
+{
+  "name": "Weather Intelligence",
+  "description": "A high-fidelity weather dashboard featuring real-time alerts, a 7-day forecast, and AI-powered intelligence weather recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
